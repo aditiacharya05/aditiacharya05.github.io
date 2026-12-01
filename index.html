@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditi Acharya</title>
+<meta name="description" content="Aditi Acharya, PhD candidate in Economics at UC San Diego. Development and labor economics: intermediaries, contracts, and low-wage labor markets in India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7; --text: #1f2328; --muted: #5b6168; --rule: #e3e0d8;
+    --accent: #7a2e2e; --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16181b; --text: #e6e4df; --muted: #a0a4a9; --rule: #2c2f33; --accent: #e0a39b; --card: #1c1f23; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Source Serif 4", Georgia, serif; font-size: 18px; line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+  a:hover { border-bottom-color: currentColor; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 56px 24px 72px; display: grid; grid-template-columns: 240px 1fr; gap: 56px; }
+  aside { position: sticky; top: 40px; align-self: start; }
+  .photo { width: 180px; height: 180px; border-radius: 50%; background: var(--rule); display: none; object-fit: cover; margin-bottom: 20px; }
+  .photo.has { display: block; }
+  h1 { font-size: 30px; font-weight: 600; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .role { font-family: Inter, system-ui, sans-serif; font-size: 14px; color: var(--muted); line-height: 1.5; margin: 0 0 20px; }
+  .links { list-style: none; padding: 0; margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; line-height: 2; }
+  main section { margin-bottom: 44px; }
+  h2 {
+    font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 500; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--muted); margin: 0 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+  }
+  h3 { font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 500; color: var(--muted); margin: 26px 0 12px; }
+  .paper { margin: 0 0 22px; }
+  .title { font-weight: 600; }
+  .meta { color: var(--muted); font-size: 16px; }
+  .meta em { font-style: italic; }
+  details { margin-top: 4px; }
+  summary { cursor: pointer; font-family: Inter, system-ui, sans-serif; font-size: 13px; color: var(--accent); list-style: none; display: inline-block; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "+ "; }
+  details[open] summary::before { content: "– "; }
+  details p { font-size: 16px; color: var(--text); margin: 8px 0 0; padding-left: 14px; border-left: 2px solid var(--rule); }
+  .about p { margin: 0 0 14px; }
+  footer { font-family: Inter, system-ui, sans-serif; font-size: 12px; color: var(--muted); }
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    .wrap { grid-template-columns: 1fr; gap: 28px; padding: 32px 16px 56px; }
+    aside { position: static; }
+    .photo { width: 120px; height: 120px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <img class="photo" src="headshot.jpg" alt="Aditi Acharya" onload="this.classList.add('has')" onerror="this.remove()">
+    <h1>Aditi Acharya</h1>
+    <p class="role">PhD Candidate in Economics<br>University of California, San Diego</p>
+    <ul class="links">
+      <li><a href="mailto:adacharya@ucsd.edu">adacharya@ucsd.edu</a></li>
+      <li><a href="Aditi_Acharya_CV.pdf">Curriculum Vitae</a></li>
+      <li><a href="https://www.linkedin.com/in/aditi-acharya-767750181/">LinkedIn</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <section class="about">
+      <h2>About</h2>
+      <p>I am a PhD candidate in Economics at UC San Diego, working in development and labor economics. My research asks how low-wage labor markets match workers to jobs when wages alone do not clear or sort them: the role of intermediaries, the contracts they write for their own employees, and the policies that shape whether workers stay in formal jobs.</p>
+      <p>Much of this work is done in partnership with firms in India, combining field experiments with large administrative and payroll records.</p>
+    </section>
+
+    <section>
+      <h2>Research</h2>
+
+      <h3>Publications</h3>
+      <div class="paper">
+        <div class="title">The Geography of School Entry: Income Effects of Local Markets</div>
+        <div class="meta"><em>World Bank Economic Review</em>, forthcoming</div>
+        <details><summary>Abstract</summary>
+          <p>This paper examines how local economic shocks affect private school supply in rural India. Constructing a pincode–year panel for Rajasthan (2005–2018) that links school census records to high-resolution rainfall anomalies, I exploit deviations from long-run local rainfall norms as plausibly exogenous shocks to agricultural income. A one-standard-deviation rainfall shock increases new private school openings by roughly 0.25 schools per pincode–year — about 25 percent of baseline entry — with effects unfolding over two years; droughts significantly suppress entry. These findings establish that private school geography is endogenous to local income conditions, introducing a supply-side channel that reinterprets results in the rainfall–schooling literature and has direct implications for proximity-based education policies such as disadvantaged-seat quotas and voucher allocations.</p>
+        </details>
+      </div>
+
+      <h3>Work in Progress</h3>
+      <div class="paper">
+        <div class="title">Contracts Within and Across Firm Boundaries: Incentive Design in Intermediated Labor Markets</div>
+        <div class="meta">with Shruthi Ramesh · Field experiment in progress · Funded by the Weiss Fund for Research in Development Economics</div>
+        <details><summary>Abstract</summary>
+          <p>Staffing intermediaries exist because matching workers to jobs through the market is costly, but an intermediary improves on the market only if its own internal contracts do not reproduce the frictions it was formed to overcome. This project studies incentive design when employees perform multiple, interdependent tasks, in a large Indian staffing intermediary whose recruiters produce low-wage employment matches at scale. A match is jointly produced across a recruiter network — the candidate one recruiter sources may be best placed by another — yet recruiters are paid piece rates on their own placements. This rewards vacancy filling but neglects two valuable activities: investing in match quality, which becomes visible only through later retention, and sharing candidates better suited to colleagues’ vacancies. We randomize a redesign of both margins in a 2×2 factorial experiment: a retention incentive, assigned across roughly 200 recruiters, that pays when placed workers stay beyond vacancy-specific milestones, and a cross-recruiter sourcing incentive, assigned across districts, that pays a recruiter when a candidate they contribute to the shared database is placed by a colleague. We test whether better contracts can raise both firm productivity and the stability of employment for low-wage workers.</p>
+        </details>
+      </div>
+
+      <div class="paper">
+        <div class="title">Paying the Worker to Stay: A Tenure-Conditional Wage Subsidy and the Early Exit of First-Time Formal Workers</div>
+        <div class="meta">Draft in progress</div>
+        <details><summary>Abstract</summary>
+          <p>Low-wage formal jobs in India end quickly, and rapid quits are often read as evidence that workers do not value the formal jobs available to them. I ask whether paying workers to stay changes this, using PM-VBRY, a national wage subsidy that pays first-time members of the Employees’ Provident Fund one month’s wage after six and twelve months of continuous service with the same employer. Using payroll records from a large staffing firm, I compare the retention of first-time and prior members before and after the scheme’s introduction, identifying first-time membership from the sequential allotment of account numbers. The setting also allows me to separate the worker-side subsidy from the scheme’s employer incentive and from changes in recruiter selection, and to ask when in the employment spell any response occurs.</p>
+        </details>
+      </div>
+
+      <div class="paper">
+        <div class="title">How Well Do Staffing Intermediaries Match Workers to Jobs? Evidence from India’s Blue-Collar Labor Markets</div>
+        <div class="meta">with Shruthi Ramesh · Descriptive analysis in progress; worker surveys planned</div>
+        <details><summary>Abstract</summary>
+          <p>Staffing intermediaries now place a large and growing share of India’s blue-collar workers, and their value to workers and employers rests on one task: producing high-quality placements, measured by how long workers stay in the jobs they are matched to. Using placement and payroll records from a large staffing firm, we document how intermediated matches perform across the hiring funnel, from offer to joining to early exit, and how this performance varies with worker characteristics, the terms of the client’s contract with the intermediary, and the thickness of the local labor market, where an intermediary’s pool of candidates and vacancies differs sharply between large and small markets. We then ask whether early exit can be predicted from information available at the hiring stage, and whether an algorithmic allocation of candidates to vacancies could improve on the matches recruiters make.</p>
+        </details>
+      </div>
+
+      
+    </section>
+
+    <section>
+      <h2>Teaching</h2>
+      <div class="meta" style="color:var(--text)">Teaching Assistant, Department of Economics, UC San Diego</div>
+      <div class="meta">Data Analysis for Social Sciences (Fall 2026, Spring 2026) · Introductory Microeconomics (Winter 2026, Fall 2025)</div>
+    </section>
+
+    <section>
+      <h2>Athletics</h2>
+      <div class="paper"><div class="title">Tennis</div><div class="meta">District and national under-14 titles, India · UC San Diego Club Tennis, 2023–2025</div></div>
+      <div class="paper"><div class="title">Basketball</div><div class="meta">State-level under-17 and under-19, Haryana · Varsity, St. Stephen’s College, 2017–2020</div></div>
+    </section>
+
+    <footer>Last updated November 2026</footer>
+  </main>
+</div>
+</body>
+</html>
